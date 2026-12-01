@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:02:45+03:30",
+  "updated_at": "2026-12-01T10:55:21+03:30",
   "timezone": "Asia/Tehran",
   "sources": [
     "tgju"
@@ -7,45 +7,45 @@
   "rates": {
     "usd_tmn": {
       "price": 2950000,
-      "change_amount": 39700,
-      "change_percent": 1.35,
-      "source_time": "2026-11-30 11:20:02"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-11-30 00:00:00"
     },
     "eur_tmn": {
       "price": 3248800,
-      "change_amount": 67400,
-      "change_percent": 2.07,
-      "source_time": "2026-11-30 19:59:49"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-11-30 00:00:00"
     },
     "gbp_tmn": {
       "price": 3886900,
-      "change_amount": 79800,
-      "change_percent": 2.05,
-      "source_time": "2026-11-30 19:59:54"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-11-30 00:00:00"
     },
     "emami_coin_tmn": {
       "price": 2620050000,
-      "change_amount": 72250000,
-      "change_percent": 2.76,
-      "source_time": "2026-11-30 19:59:56"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-11-30 00:00:00"
     },
     "half_coin_tmn": {
       "price": 1392300000,
-      "change_amount": 29500000,
-      "change_percent": 2.12,
-      "source_time": "2026-11-30 19:59:29"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-11-30 00:00:00"
     },
     "gram_gold_18k_tmn": {
       "price": 257853000,
-      "change_amount": 8209000,
-      "change_percent": 3.18,
-      "source_time": "2026-11-30 19:59:54"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-11-30 00:00:00"
     },
     "btc_tmn": {
-      "price": 176430482000,
-      "change_amount": 4185972000,
-      "change_percent": 2.37,
-      "source_time": "2026-11-30 20:01:45"
+      "price": 180806270000,
+      "change_amount": 7499402000,
+      "change_percent": 4.33,
+      "source_time": "2026-12-01 10:52:34"
     }
   },
   "history": "data/{year}/{month}/{day}.json"
