@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T02:15:12+03:30",
+  "updated_at": "2026-12-09T10:48:29+03:30",
   "timezone": "Asia/Tehran",
   "sources": [
     "tgju"
@@ -42,10 +42,10 @@
       "source_time": "2026-12-08 00:00:00"
     },
     "btc_tmn": {
-      "price": 141934614000,
-      "change_amount": 614679000,
-      "change_percent": 0.43,
-      "source_time": "2026-12-09 02:01:57"
+      "price": 143739921000,
+      "change_amount": 1190628000,
+      "change_percent": 0.84,
+      "source_time": "2026-12-09 10:47:09"
     }
   },
   "history": "data/{year}/{month}/{day}.json"
