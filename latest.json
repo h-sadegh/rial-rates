@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-14T11:51:38+03:30",
+  "updated_at": "2026-12-15T09:20:49+03:30",
   "timezone": "Asia/Tehran",
   "sources": [
     "tgju"
   ],
   "rates": {
     "usd_tmn": {
-      "price": 2869100,
-      "change_amount": 15900,
-      "change_percent": 0.55,
-      "source_time": "2026-12-14 11:51:30"
+      "price": 2852000,
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-14 00:00:00"
     },
     "eur_tmn": {
-      "price": 3099700,
-      "change_amount": 62300,
-      "change_percent": 2.01,
-      "source_time": "2026-12-14 11:51:28"
+      "price": 3082100,
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-14 00:00:00"
     },
     "gbp_tmn": {
-      "price": 3708600,
-      "change_amount": 73900,
-      "change_percent": 1.99,
-      "source_time": "2026-12-14 11:51:28"
+      "price": 3684300,
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-14 00:00:00"
     },
     "emami_coin_tmn": {
-      "price": 2539650000,
-      "change_amount": 22450000,
-      "change_percent": 0.88,
-      "source_time": "2026-12-14 11:51:30"
+      "price": 2486850000,
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-14 00:00:00"
     },
     "half_coin_tmn": {
-      "price": 1344200000,
-      "change_amount": 7400000,
-      "change_percent": 0.55,
-      "source_time": "2026-12-14 11:49:36"
+      "price": 1323600000,
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-14 00:00:00"
     },
     "gram_gold_18k_tmn": {
-      "price": 250365000,
-      "change_amount": 5360000,
-      "change_percent": 2.14,
-      "source_time": "2026-12-14 11:51:24"
+      "price": 246246000,
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-14 00:00:00"
     },
     "btc_tmn": {
-      "price": 138398071000,
-      "change_amount": 2546793000,
-      "change_percent": 1.84,
-      "source_time": "2026-12-14 11:51:09"
+      "price": 128761798000,
+      "change_amount": 6297282000,
+      "change_percent": 4.89,
+      "source_time": "2026-12-15 09:17:18"
     }
   },
   "history": "data/{year}/{month}/{day}.json"
