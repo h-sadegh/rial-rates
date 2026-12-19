@@ -1,0 +1,55 @@
+{
+  "date": "20",
+  "samples": [
+    {
+      "fetched_at": "2026-12-20T02:08:34+03:30",
+      "sources": [
+        "tgju"
+      ],
+      "rates": {
+        "usd_tmn": {
+          "price": 2875000,
+          "change_amount": 0,
+          "change_percent": 0,
+          "source_time": "2026-12-19 00:00:00"
+        },
+        "eur_tmn": {
+          "price": 3093400,
+          "change_amount": 0,
+          "change_percent": 0,
+          "source_time": "2026-12-19 00:00:00"
+        },
+        "gbp_tmn": {
+          "price": 3698400,
+          "change_amount": 0,
+          "change_percent": 0,
+          "source_time": "2026-12-19 00:00:00"
+        },
+        "emami_coin_tmn": {
+          "price": 2516600000,
+          "change_amount": 0,
+          "change_percent": 0,
+          "source_time": "2026-12-19 00:00:00"
+        },
+        "half_coin_tmn": {
+          "price": 1306100000,
+          "change_amount": 0,
+          "change_percent": 0,
+          "source_time": "2026-12-19 00:00:00"
+        },
+        "gram_gold_18k_tmn": {
+          "price": 252027000,
+          "change_amount": 0,
+          "change_percent": 0,
+          "source_time": "2026-12-19 00:00:00"
+        },
+        "btc_tmn": {
+          "price": 137393286000,
+          "change_amount": 484432000,
+          "change_percent": 0.35,
+          "source_time": "2026-12-20 02:08:17"
+        }
+      }
+    }
+  ]
+}
