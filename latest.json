@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:21:57+03:30",
+  "updated_at": "2027-01-01T01:54:45+03:30",
   "timezone": "Asia/Tehran",
   "sources": [
     "tgju"
@@ -7,45 +7,45 @@
   "rates": {
     "usd_tmn": {
       "price": 2949400,
-      "change_amount": 14400,
-      "change_percent": 0.49,
-      "source_time": "2026-12-31 16:59:56"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-31 00:00:00"
     },
     "eur_tmn": {
       "price": 3155600,
-      "change_amount": 26500,
-      "change_percent": 0.85,
-      "source_time": "2026-12-31 16:59:58"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-31 00:00:00"
     },
     "gbp_tmn": {
       "price": 3781900,
-      "change_amount": 37600,
-      "change_percent": 1,
-      "source_time": "2026-12-31 16:59:58"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-31 00:00:00"
     },
     "emami_coin_tmn": {
       "price": 2556950000,
-      "change_amount": 9300000,
-      "change_percent": 0.37,
-      "source_time": "2026-12-31 16:59:56"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-31 00:00:00"
     },
     "half_coin_tmn": {
       "price": 1321300000,
-      "change_amount": 12800000,
-      "change_percent": 0.98,
-      "source_time": "2026-12-31 14:07:10"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-31 00:00:00"
     },
     "gram_gold_18k_tmn": {
       "price": 253308000,
-      "change_amount": 720000,
-      "change_percent": 0.29,
-      "source_time": "2026-12-31 16:59:58"
+      "change_amount": 0,
+      "change_percent": 0,
+      "source_time": "2026-12-31 00:00:00"
     },
     "btc_tmn": {
-      "price": 149403493000,
-      "change_amount": 3697290000,
-      "change_percent": 2.54,
-      "source_time": "2026-12-31 20:20:55"
+      "price": 149942982000,
+      "change_amount": 1026140000,
+      "change_percent": 0.69,
+      "source_time": "2027-01-01 01:52:43"
     }
   },
   "history": "data/{year}/{month}/{day}.json"
