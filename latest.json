@@ -1,51 +1,51 @@
 {
-  "updated_at": "2027-01-02T18:25:50+03:30",
+  "updated_at": "2027-01-02T23:17:10+03:30",
   "timezone": "Asia/Tehran",
   "sources": [
     "tgju"
   ],
   "rates": {
     "usd_tmn": {
-      "price": 2925600,
-      "change_amount": 23800,
-      "change_percent": 0.81,
-      "source_time": "2027-01-02 18:25:30"
+      "price": 2920000,
+      "change_amount": 29400,
+      "change_percent": 1.01,
+      "source_time": "2027-01-02 19:59:56"
     },
     "eur_tmn": {
       "price": 3119800,
       "change_amount": 35800,
       "change_percent": 1.15,
-      "source_time": "2027-01-02 18:25:24"
+      "source_time": "2027-01-02 19:59:54"
     },
     "gbp_tmn": {
       "price": 3743600,
       "change_amount": 38300,
       "change_percent": 1.02,
-      "source_time": "2027-01-02 18:25:24"
+      "source_time": "2027-01-02 19:59:54"
     },
     "emami_coin_tmn": {
-      "price": 2457600000,
-      "change_amount": 99350000,
-      "change_percent": 4.04,
-      "source_time": "2027-01-02 18:25:28"
+      "price": 2458700000,
+      "change_amount": 98250000,
+      "change_percent": 4,
+      "source_time": "2027-01-02 19:59:57"
     },
     "half_coin_tmn": {
-      "price": 1265300000,
-      "change_amount": 56000000,
-      "change_percent": 4.43,
-      "source_time": "2027-01-02 17:49:46"
+      "price": 1267900000,
+      "change_amount": 53400000,
+      "change_percent": 4.21,
+      "source_time": "2027-01-02 19:30:22"
     },
     "gram_gold_18k_tmn": {
-      "price": 241461000,
-      "change_amount": 11847000,
-      "change_percent": 4.91,
-      "source_time": "2027-01-02 18:25:30"
+      "price": 240660000,
+      "change_amount": 12648000,
+      "change_percent": 5.26,
+      "source_time": "2027-01-02 19:59:54"
     },
     "btc_tmn": {
-      "price": 140635912000,
-      "change_amount": 6830658000,
-      "change_percent": 4.86,
-      "source_time": "2027-01-02 18:23:43"
+      "price": 142070359000,
+      "change_amount": 5396211000,
+      "change_percent": 3.8,
+      "source_time": "2027-01-02 23:16:24"
     }
   },
   "history": "data/{year}/{month}/{day}.json"
